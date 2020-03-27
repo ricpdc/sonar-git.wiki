@@ -5,6 +5,7 @@
 This page provides the experimental data and analysis reports for the study of 13 open source projects in GitHub and SonarCloud, in order to figure out causality relationships between development effort configurations and software quality measures.
 
 * The python script for collecting data via API from GitHub is here:
+https://github.com/ricpdc/sonar-git/blob/master/src/github/github_api_client.py
 
 * The python script for collecting data via API from SonarCloud is here:
 
